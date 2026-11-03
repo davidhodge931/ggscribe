@@ -1,3 +1,7 @@
+# ggscribe (development)
+
+* Added a readme example.
+
 # ggscribe 1.0.0
 
 * Removed aes_contrast. 
