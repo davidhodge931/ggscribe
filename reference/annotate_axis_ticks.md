@@ -44,9 +44,10 @@ annotate_axis_ticks(
 
 - length:
 
-  Total tick length. Supports `rel()`. Negative values flip the tick
-  direction. Defaults to `rel(1)`. May be a vector recycled across all
-  breaks in order.
+  Total tick length. Supports
+  [`rel()`](https://ggplot2.tidyverse.org/reference/element.html).
+  Negative values flip the tick direction. Defaults to `rel(1)`. May be
+  a vector recycled across all breaks in order.
 
 - colour:
 
@@ -55,8 +56,9 @@ annotate_axis_ticks(
 
 - linewidth:
 
-  Inherits from `axis.ticks` in the set theme. Supports `rel()`. May be
-  a vector recycled across all breaks in order.
+  Inherits from `axis.ticks` in the set theme. Supports
+  [`rel()`](https://ggplot2.tidyverse.org/reference/element.html). May
+  be a vector recycled across all breaks in order.
 
 - linetype:
 

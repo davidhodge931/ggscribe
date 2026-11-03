@@ -45,9 +45,10 @@ annotate_axis_bracket(
 
 - length:
 
-  Length of the bracket caps. Supports `rel()`. Negative values flip the
-  cap direction. Defaults to `rel(1)`. May be a vector the same length
-  as the number of axes.
+  Length of the bracket caps. Supports
+  [`rel()`](https://ggplot2.tidyverse.org/reference/element.html).
+  Negative values flip the cap direction. Defaults to `rel(1)`. May be a
+  vector the same length as the number of axes.
 
 - colour:
 
@@ -57,8 +58,9 @@ annotate_axis_bracket(
 
 - linewidth:
 
-  Inherits from `axis.ticks` in the set theme. Supports `rel()`. May be
-  a vector the same length as the number of axes.
+  Inherits from `axis.ticks` in the set theme. Supports
+  [`rel()`](https://ggplot2.tidyverse.org/reference/element.html). May
+  be a vector the same length as the number of axes.
 
 - linetype:
 

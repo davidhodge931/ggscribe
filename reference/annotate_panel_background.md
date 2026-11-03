@@ -55,7 +55,8 @@ annotate_panel_background(
 
 - linewidth:
 
-  Inherits from `panel.border` in the set theme. Supports `rel()`. May
+  Inherits from `panel.border` in the set theme. Supports
+  [`rel()`](https://ggplot2.tidyverse.org/reference/element.html). May
   be a vector.
 
 - linetype:

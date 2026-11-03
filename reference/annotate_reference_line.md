@@ -40,8 +40,9 @@ annotate_reference_line(
 
 - linewidth:
 
-  Inherits from `axis.line` in the set theme. Supports `rel()`. May be a
-  vector the same length as the total number of lines.
+  Inherits from `axis.line` in the set theme. Supports
+  [`rel()`](https://ggplot2.tidyverse.org/reference/element.html). May
+  be a vector the same length as the total number of lines.
 
 - linetype:
 

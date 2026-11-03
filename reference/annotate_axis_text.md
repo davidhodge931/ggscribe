@@ -62,8 +62,9 @@ annotate_axis_text(
 - length:
 
   Offset from the axis line including tick length and margin. Supports
-  `rel()`. Negative values place text on the opposite side. Defaults to
-  `rel(1)`. May be a vector recycled across all breaks in order.
+  [`rel()`](https://ggplot2.tidyverse.org/reference/element.html).
+  Negative values place text on the opposite side. Defaults to `rel(1)`.
+  May be a vector recycled across all breaks in order.
 
 - angle:
 
