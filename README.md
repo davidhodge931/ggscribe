@@ -35,12 +35,12 @@ set_theme(
 
 mtcars |>
   ggplot() +
-  aes(x = wt, y = mpg, colour = as.factor(gear), fill = as.factor(gear)) +
-  scale_colour_blend_discrete() +
+  aes(x = wt, y = mpg, fill = as.factor(gear)) +
+  scale_fill_blend_discrete() +
   #reference lines and background
-  annotate_reference_line(xintercept = 2.4) +
-  annotate_reference_line(yintercept = 12)  +
-  annotate_panel_shade(
+  annotate_rule(xintercept = 2.4) +
+  annotate_rule(yintercept = 12)  +
+  annotate_shade(
     xmin = 4,
     xmax = 5,
   ) +

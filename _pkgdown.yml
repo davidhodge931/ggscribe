@@ -13,7 +13,7 @@ reference:
   - annotate_axis_ticks
   - annotate_axis_bracket
   - annotate_axis_text
-  - annotate_panel_background
-  - annotate_panel_grid
-  - annotate_panel_shade
-  - annotate_reference_line
+  - annotate_background
+  - annotate_gridlines
+  - annotate_shade
+  - annotate_rule

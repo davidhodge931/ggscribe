@@ -820,11 +820,11 @@ annotate_axis_line <- function(
   })
 }
 
-# annotate_reference_line --------------------------------------------------------------
+# annotate_rule --------------------------------------------------------------
 
-#' Annotate a reference line
+#' Annotate a rule (i.e. reference line)
 #'
-#' Draws one or more reference lines within the panel, with style defaults
+#' Draws one or more rules (i.e. reference lines) within the panel, with style defaults
 #' taken from the `axis.line` element of the set theme.
 #'
 #' The arrow (if any) points in the positive direction by default — rightward
@@ -853,7 +853,7 @@ annotate_axis_line <- function(
 #'
 #' @return A list of ggplot2 annotation layers.
 #' @export
-annotate_reference_line <- function(
+annotate_rule <- function(
   xintercept = NULL,
   yintercept = NULL,
   colour = NULL,
@@ -954,7 +954,7 @@ annotate_reference_line <- function(
   })
 }
 
-# annotate_panel_grid ------------------------------------------------------------------
+# annotate_gridlines ------------------------------------------------------------------
 
 #' Annotate panel gridlines
 #'
@@ -994,7 +994,7 @@ annotate_reference_line <- function(
 #'
 #' @return A list of ggplot2 annotation layers.
 #' @export
-annotate_panel_grid <- function(
+annotate_gridlines <- function(
   xintercept = NULL,
   yintercept = NULL,
   xmin = -Inf,
@@ -1023,7 +1023,7 @@ annotate_panel_grid <- function(
   axis_defaults <- lapply(axis_specs, function(axis_spec) {
     grid_el <- .default(
       .calc_theme_element(
-        .annotate_panel_grid_hierarchy(axis_spec$int_axis),
+        .annotate_gridlines_hierarchy(axis_spec$int_axis),
         current_theme
       ),
       ggplot2::element_line(colour = "grey92", linewidth = 1, linetype = 1)
@@ -1148,7 +1148,7 @@ annotate_panel_grid <- function(
   Filter(Negate(is.null), layers)
 }
 
-# annotate_panel_background ------------------------------------------------------------
+# annotate_background ------------------------------------------------------------
 
 #' Annotate a panel background region
 #'
@@ -1179,7 +1179,7 @@ annotate_panel_grid <- function(
 #'
 #' @return A list containing annotation layers.
 #' @export
-annotate_panel_background <- function(
+annotate_background <- function(
   xmin = -Inf,
   xmax = Inf,
   ymin = -Inf,
@@ -1288,15 +1288,15 @@ annotate_panel_background <- function(
   })
 }
 
-# annotate_panel_shade -----------------------------------------------------------------
+# annotate_shade -----------------------------------------------------------------
 
 #' Annotate a shaded panel region
 #'
-#' A convenience wrapper around `annotate_panel_background()` with a smart shade default
+#' A convenience wrapper around `annotate_background()` with a smart shade default
 #' which blends the panel background fill with `jumble::slate` at 25% opacity
 #' with no border. Should be placed before geom layers.
 #'
-#' @inheritParams annotate_panel_background
+#' @inheritParams annotate_background
 #' @param fill Fill colour.
 #' @param alpha Opacity. Defaults to `0.2`. May be a vector.
 #' @param colour Border colour. Defaults to `"transparent"`. May be a vector.
@@ -1304,7 +1304,7 @@ annotate_panel_background <- function(
 #'
 #' @return A list containing annotation layers.
 #' @export
-annotate_panel_shade <- function(
+annotate_shade <- function(
   xmin = -Inf,
   xmax = Inf,
   ymin = -Inf,
@@ -1321,7 +1321,7 @@ annotate_panel_shade <- function(
     fill <- .shade_fill()
   }
 
-  annotate_panel_background(
+  annotate_background(
     xmin = xmin,
     xmax = xmax,
     ymin = ymin,
@@ -1764,7 +1764,7 @@ annotate_panel_shade <- function(
   }
 }
 
-.annotate_panel_grid_hierarchy <- function(int_axis) {
+.annotate_gridlines_hierarchy <- function(int_axis) {
   if (int_axis == "x") {
     c("panel.grid.major.x", "panel.grid.major", "panel.grid")
   } else {
@@ -1773,12 +1773,12 @@ annotate_panel_shade <- function(
 }
 
 .shade_fill <- function() {
-  annotate_panel_background <- ggplot2::get_theme()$panel.background@fill
-  if (.is_col_dark(annotate_panel_background)) {
-    blends::screen(annotate_panel_background, jumble::slate)
+  annotate_background <- ggplot2::get_theme()$panel.background@fill
+  if (.is_col_dark(annotate_background)) {
+    blends::screen(annotate_background, jumble::slate)
   }
   else {
-    blends::multiply(annotate_panel_background, jumble::slate)
+    blends::multiply(annotate_background, jumble::slate)
   }
 }
 
