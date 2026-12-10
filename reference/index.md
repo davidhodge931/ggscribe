@@ -17,11 +17,11 @@
   : Annotate an axis bracket
 - [`annotate_axis_text()`](https://davidhodge931.github.io/ggscribe/reference/annotate_axis_text.md)
   : Annotate axis text
-- [`annotate_panel_background()`](https://davidhodge931.github.io/ggscribe/reference/annotate_panel_background.md)
+- [`annotate_background()`](https://davidhodge931.github.io/ggscribe/reference/annotate_background.md)
   : Annotate a panel background region
-- [`annotate_panel_grid()`](https://davidhodge931.github.io/ggscribe/reference/annotate_panel_grid.md)
+- [`annotate_gridlines()`](https://davidhodge931.github.io/ggscribe/reference/annotate_gridlines.md)
   : Annotate panel gridlines
-- [`annotate_panel_shade()`](https://davidhodge931.github.io/ggscribe/reference/annotate_panel_shade.md)
+- [`annotate_shade()`](https://davidhodge931.github.io/ggscribe/reference/annotate_shade.md)
   : Annotate a shaded panel region
-- [`annotate_reference_line()`](https://davidhodge931.github.io/ggscribe/reference/annotate_reference_line.md)
-  : Annotate a reference line
+- [`annotate_rule()`](https://davidhodge931.github.io/ggscribe/reference/annotate_rule.md)
+  : Annotate a rule (i.e. reference line)

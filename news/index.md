@@ -1,5 +1,11 @@
 # Changelog
 
+## ggscribe 2.0.0
+
+- Added a readme example.
+- Renamed panel functions to remove panel from function name.
+- Renamed `annotate_reference_line` to `annotate_rule`.
+
 ## ggscribe 1.0.0
 
 CRAN release: 2026-09-11
