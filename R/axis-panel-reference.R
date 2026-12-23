@@ -1293,7 +1293,7 @@ annotate_background <- function(
 #' Annotate a shaded panel region
 #'
 #' A convenience wrapper around `annotate_background()` with a smart shade default
-#' which blends the panel background fill with `jumble::slate` at 25% opacity
+#' which blends the panel background fill with `jumble::slate` at 20% opacity
 #' with no border. Should be placed before geom layers.
 #'
 #' @inheritParams annotate_background

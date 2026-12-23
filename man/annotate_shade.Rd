@@ -48,6 +48,6 @@ A list containing annotation layers.
 }
 \description{
 A convenience wrapper around \code{annotate_background()} with a smart shade default
-which blends the panel background fill with \code{jumble::slate} at 25\% opacity
+which blends the panel background fill with \code{jumble::slate} at 20\% opacity
 with no border. Should be placed before geom layers.
 }
